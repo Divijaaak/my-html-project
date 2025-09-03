@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hobby Survey</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        
+            background-color: #ebd0d5;
+        }
+    
+            width: 80%;
+            margin: 40px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    
+        <h2>Hobby Survey for 13-18 years</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="13" max="18"><br><br>
+            <label for="hobbies">What are your hobbies? (Select all that apply):</label><br>
+            <input type="checkbox" id="sports" name="hobbies" value="Sports">
+            <label for="sports">Sports</label><br>
+            <input type="checkbox" id="music" name="hobbies" value="Music">
+            <label for="music">Music</label><br>
+            <input type="checkbox" id="dance" name="hobbies" value="Dance">
+            <label for="dance">Dance</label><br>
+            <input type="checkbox" id="art" name="hobbies" value="Art">
+            <label for="art">Art</label><br>
+            <input type="checkbox" id="reading" name="hobbies" value="Reading">
+            <label for="reading">Reading</label><br>
+            <input type="checkbox" id="other" name="hobbies" value="Other">
+            <label for="other">Other (please specify):</label>
+            <input type="text" id="other-hobby" name="other-hobby"><br><br>
+            <label for="favorite-hobby">What is your favorite hobby?</label><br>
+            <input type="text" id="favorite-hobby" name="favorite-hobby"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+</body>
+</html>
